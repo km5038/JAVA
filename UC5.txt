@@ -1,0 +1,13 @@
+import java.util.*;
+class UC5{
+public static void main(){
+String lines[]={String.join("    *** ","   "+"*********","   ","*********");
+                String.join("  **   **","  ","*       *","   ","*       *");
+                String.join("  **   **","  ","*       *"+"   ","*       *");
+                String.join("  **   **","  ","*********"+"   ","*********");
+                String.join("  **   **","  ","*"+"           ","*");
+                String.join("  **   **","  ","*"+"           ","*");
+                String.join("    *** ","   ","*"+"           ","*");
+}
+}
+}
